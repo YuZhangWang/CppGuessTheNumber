@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/82GuessTheNumber` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppGuessTheNumber`](https://github.com/YuZhangWang/CppGuessTheNumber) |
-| 配套博客 | [Guess The Number](https://yuzhang.wang/project-cpp-guess-the-number/) |
+| 配套博客 | [Guess The Number](https://yuzhang.wang/202-cpp-guess-the-number/) |
 
 ## 目录结构
 
@@ -134,7 +134,7 @@ fn main() {
 
 ## 相关文章
 
-- 博客文章：[Guess The Number](https://yuzhang.wang/project-cpp-guess-the-number/)
+- 博客文章：[Guess The Number](https://yuzhang.wang/202-cpp-guess-the-number/)
 - GitHub 仓库：[CppGuessTheNumber](https://github.com/YuZhangWang/CppGuessTheNumber)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
